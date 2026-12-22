@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B.WORKS デザイン一覧</title><meta name="claude:search" content="B.WORKSのTシャツとロンTのデザインを並べた写真一覧。写真を押すと大きくなり、もう一度押すと戻る。"><style>
+body{font-family:sans-serif;margin:24px;background:#f4f4f4}h1{font-size:20px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+figure{margin:0;background:#fff;border-radius:8px;padding:12px}
+.ph{display:flex;gap:6px}.ph img{width:100%;min-width:0;cursor:zoom-in}
+figcaption{font-size:14px;line-height:1.6}
+#z{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);cursor:zoom-out}#z img{width:100%;height:100%;object-fit:contain}
+#z button{position:absolute;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);font-size:18px;padding:12px 32px;border:0;border-radius:30px;background:#fff;color:#000}
+</style></head><body><h1>B.WORKS デザイン一覧(2026年12月22日時点・12点)</h1><p>写真をクリックすると大きくなります。</p><main>
+<figure><div class="ph"><img src="img/01.png" alt="Jesus Skate #1 Tシャツ(7.4oz・ホワイト)" loading="lazy"></div><figcaption>Jesus Skate #1 Tシャツ(7.4oz・ホワイト)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/02.png" alt="Jesus Skate #1 Tシャツ(7.4oz・ブラック)" loading="lazy"></div><figcaption>Jesus Skate #1 Tシャツ(7.4oz・ブラック)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/03.png" alt="Daniel in the Lions&#x27; Den #1 Tシャツ(7.4oz・ホワイト)" loading="lazy"></div><figcaption>Daniel in the Lions&#x27; Den #1 Tシャツ(7.4oz・ホワイト)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/04.png" alt="Daniel in the Lions&#x27; Den #1 Tシャツ(7.4oz・ブラック)" loading="lazy"></div><figcaption>Daniel in the Lions&#x27; Den #1 Tシャツ(7.4oz・ブラック)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/05.png" alt="Daniel in the Lions&#x27; Den #2 Tシャツ(7.4oz・ホワイト)" loading="lazy"></div><figcaption>Daniel in the Lions&#x27; Den #2 Tシャツ(7.4oz・ホワイト)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/06.png" alt="Daniel in the Lions&#x27; Den #2 Tシャツ(7.4oz・ブラック)" loading="lazy"></div><figcaption>Daniel in the Lions&#x27; Den #2 Tシャツ(7.4oz・ブラック)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/07.png" alt="FOLLOW Tシャツ(7.4oz・ホワイト)" loading="lazy"></div><figcaption>FOLLOW Tシャツ(7.4oz・ホワイト)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/08.png" alt="FOLLOW Tシャツ(7.4oz・ブラック)" loading="lazy"></div><figcaption>FOLLOW Tシャツ(7.4oz・ブラック)<br>5,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/09.png" alt="FOLLOW ロングスリーブTシャツ(6.5oz・ホワイト)" loading="lazy"></div><figcaption>FOLLOW ロングスリーブTシャツ(6.5oz・ホワイト)<br>6,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/10.png" alt="FOLLOW ロングスリーブTシャツ(6.5oz・ブラック)" loading="lazy"></div><figcaption>FOLLOW ロングスリーブTシャツ(6.5oz・ブラック)<br>6,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/11.png" alt="メネメネテケルウパルシン #1 Tシャツ(7.4oz・ブラック)" loading="lazy"><img src="img/12.png" alt="メネメネテケルウパルシン #1 Tシャツ(7.4oz・ブラック)" loading="lazy"></div><figcaption>メネメネテケルウパルシン #1 Tシャツ(7.4oz・ブラック)<br>6,500円</figcaption></figure>
+<figure><div class="ph"><img src="img/13.png" alt="メネメネテケルウパルシン#2  Tシャツ(7.4oz・ブラック)" loading="lazy"><img src="img/14.png" alt="メネメネテケルウパルシン#2  Tシャツ(7.4oz・ブラック)" loading="lazy"></div><figcaption>メネメネテケルウパルシン#2  Tシャツ(7.4oz・ブラック)<br>6,500円</figcaption></figure>
+</main><div id="z"><img alt=""><button type="button">✕ 閉じる</button></div><script>
+const z=document.getElementById('z'),big=z.querySelector('img');
+const hide=()=>{z.style.display='none';document.body.style.overflow=''};
+const close=()=>history.state&&history.state.zoom?history.back():hide();
+document.querySelectorAll('.ph img').forEach(i=>i.onclick=()=>{big.src=i.src;z.style.display='block';document.body.style.overflow='hidden';history.pushState({zoom:1},'')});
+z.onclick=close;addEventListener('popstate',hide);
+</script></body></html>
